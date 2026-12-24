@@ -8,6 +8,7 @@ This is a static HTML/CSS/JavaScript demo prepared for Netlify Drop. It does not
 3. Go to https://app.netlify.com/drop
 4. Drag the **folder contents** (especially `index.html`, `styles.css`, and `app.js`) onto the drop area. If your browser will not accept a folder, upload the extracted folder as a ZIP through Netlify's supported deploy flow, or select all three files and the README together.
 5. Wait for Netlify to finish publishing and open the site URL it provides.
+## Live Demo : https://6ac9c3e9dc72e5c91a1333ba--prismatic-yeot-8924e6.netlify.app/
 
 ## Demo logins
 - Customer mobile: `9100000001`
